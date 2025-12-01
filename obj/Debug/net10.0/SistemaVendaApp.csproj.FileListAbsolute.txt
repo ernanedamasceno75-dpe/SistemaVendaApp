@@ -1,0 +1,14 @@
+C:\Users\ernan\Documents\PROJETOS CSHARP\SistemaVendaApp\obj\Debug\net10.0\SistemaVendaApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ernan\Documents\PROJETOS CSHARP\SistemaVendaApp\obj\Debug\net10.0\SistemaVendaApp.AssemblyInfoInputs.cache
+C:\Users\ernan\Documents\PROJETOS CSHARP\SistemaVendaApp\obj\Debug\net10.0\SistemaVendaApp.AssemblyInfo.cs
+C:\Users\ernan\Documents\PROJETOS CSHARP\SistemaVendaApp\obj\Debug\net10.0\SistemaVendaApp.csproj.CoreCompileInputs.cache
+C:\Users\ernan\Documents\PROJETOS CSHARP\SistemaVendaApp\bin\Debug\net10.0\SistemaVendaApp.exe
+C:\Users\ernan\Documents\PROJETOS CSHARP\SistemaVendaApp\bin\Debug\net10.0\SistemaVendaApp.deps.json
+C:\Users\ernan\Documents\PROJETOS CSHARP\SistemaVendaApp\bin\Debug\net10.0\SistemaVendaApp.runtimeconfig.json
+C:\Users\ernan\Documents\PROJETOS CSHARP\SistemaVendaApp\bin\Debug\net10.0\SistemaVendaApp.dll
+C:\Users\ernan\Documents\PROJETOS CSHARP\SistemaVendaApp\bin\Debug\net10.0\SistemaVendaApp.pdb
+C:\Users\ernan\Documents\PROJETOS CSHARP\SistemaVendaApp\obj\Debug\net10.0\SistemaVendaApp.dll
+C:\Users\ernan\Documents\PROJETOS CSHARP\SistemaVendaApp\obj\Debug\net10.0\refint\SistemaVendaApp.dll
+C:\Users\ernan\Documents\PROJETOS CSHARP\SistemaVendaApp\obj\Debug\net10.0\SistemaVendaApp.pdb
+C:\Users\ernan\Documents\PROJETOS CSHARP\SistemaVendaApp\obj\Debug\net10.0\SistemaVendaApp.genruntimeconfig.cache
+C:\Users\ernan\Documents\PROJETOS CSHARP\SistemaVendaApp\obj\Debug\net10.0\ref\SistemaVendaApp.dll

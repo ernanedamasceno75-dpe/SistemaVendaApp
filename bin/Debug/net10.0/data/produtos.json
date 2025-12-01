@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "NomeProduto": "Caderno",
+    "Preco": 5.5,
+    "Quantidade": 1
+  },
+  {
+    "Id": 2,
+    "NomeProduto": "R\u00E9gua",
+    "Preco": 2.35,
+    "Quantidade": 10
+  },
+  {
+    "Id": 3,
+    "NomeProduto": "Borracha",
+    "Preco": 3.15,
+    "Quantidade": 21
+  }
+]
